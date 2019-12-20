@@ -26,4 +26,8 @@ https://api.telegram.org/bot<your_bot_token>/setWebhook?url=https://your-server-
 
 ### 4) Send a text to the robot to test
 
-Welcome to botfire
+<br>
+
+<p align="center">
+  <img style="margin:auto;" src="https://imgur.com/download/IAYjC8G">
+</p>
