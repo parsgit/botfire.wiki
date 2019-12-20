@@ -1,3 +1,3 @@
 Welcome to the botfire wiki!
 
-Edit messages
+[basic usage sample](https://github.com/parsgit/botfire/wiki/a-basic-example-of-a-robot)
